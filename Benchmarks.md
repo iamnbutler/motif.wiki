@@ -1,1 +1,5 @@
-a
+# Benchmark Results
+
+| Date | Commit | scene_build (ns) | quad_render (fps) |
+|------|--------|------------------|-------------------|
+| 2026-03-04 | 4b2a7e5 | N/A | 8.29 |
